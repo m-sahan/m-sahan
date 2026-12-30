@@ -1,7 +1,7 @@
 - 👋 Hello, I'm Şahan
 - 👀 I'm interested in cyber security and machine learning...
 - 🌱 I am currently learning machine learning on Python...
-- 📫 How to reach me... instagram:@sahanunr linkedin:@msahanuner
+- 📫 How to reach me... linkedin:@msahanuner
 
 
 
